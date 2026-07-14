@@ -1,0 +1,16 @@
+[package]
+name = "nonce-gap-tracker"
+version = "0.1.0"
+edition = "2021"
+authors = ["iuswg"]
+license = "MIT"
+
+[lib]
+name = "nonce_tracker"
+path = "src/lib.rs"
+
+[[bin]]
+name = "nonces"
+path = "src/main.rs"
+
+[dependencies]
